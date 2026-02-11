@@ -1,0 +1,111 @@
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+} */
+
+/* PANIC SECTION – FLAT HERO STYLE */
+.panic-section {
+  background: #f2f4f6;   /* same as home hero */
+  padding: 120px 80px;
+}
+
+/* LAYOUT */
+.panic-layout {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+
+/* LEFT */
+.panic-left {
+  flex: 1;
+}
+
+/* BIG STEP NUMBER */
+.step-number {
+  font-size: 72px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+  color: #000000;
+}
+
+/* MAIN INSTRUCTION */
+.panic-step {
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 1.4;
+  margin-bottom: 50px;
+  color: #000000;
+  max-width: 520px;
+}
+
+/* DONE BUTTON */
+.panic-btn-manual {
+  text-decoration: none;
+  background: #000000;
+  color: #ffffff;
+  border: none;
+  padding: 16px 42px;
+  border-radius: 40px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.panic-btn-manual:hover {
+  transform: translateY(-2px);
+  background: #222222;
+}
+
+/* RIGHT */
+.panic-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.panic-right img {
+  width: 100%;
+  max-width: 420px;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .panic-layout {
+    flex-direction: column;
+    text-align: center;
+    gap: 50px;
+  }
+
+  .step-number {
+    font-size: 52px;
+  }
+
+  .panic-step {
+    font-size: 26px;
+  }
+}
+
+
+.panic-final-actions {
+  margin-top: 40px;
+  display: flex;
+  gap: 20px;
+}
+
+.panic-btn-manual.secondary {
+  text-decoration: none;
+  background: transparent;
+  color: #000;
+  border: 2px solid #000;
+}
+
+
+.panic-btn-manual.secondary:hover {
+  background: #000;
+  color: #fff;
+}

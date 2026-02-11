@@ -1,0 +1,149 @@
+/* PAGE — NO BACKGROUND */
+.hg-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: system-ui, sans-serif;
+}
+
+
+
+/* HEADER */
+.hg-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  font-weight: 600;
+}
+
+.hg-body {
+    display: flex;
+    align-items: flex-start;
+    padding: 60px 40px 40px 120px;
+    margin-bottom: 10vh;
+}
+
+
+/* FLOATING TEXT (NO CARD LOOK) */
+.hg-card {
+  width: 520px;
+  margin-left:10vw;
+  /* FLOATING FEEL */
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+
+  /* spacing */
+  padding-right: 40px;
+}
+
+/* ILLUSTRATION CONTAINER */
+.hg-illustration {
+  flex-shrink: 0;
+  margin-left: -10vw;   /* ⬅️ moves image 10% to the left */
+}
+
+
+.hg-illustration img {
+  width: 520px;        /* ⬅️ increased size */
+  max-width: none;    /* ⬅️ allow it to grow */
+  height: auto;
+  
+}
+
+
+/* PROGRESS BAR */
+.progress {
+  height: 3px;
+  background: #e6e2d8;
+  margin-bottom: 16px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #e0b300;
+}
+
+/* TEXT */
+.step {
+  font-size: 14px;
+  color: #666;
+}
+
+.prefix {
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+.question {
+  margin: 14px 0 24px;
+  max-width: 520px;
+}
+
+/* INPUTS */
+input,
+select {
+  width: 100%;
+  max-width: 420px;
+  padding: 12px;
+  font-size: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: #fff;
+}
+
+/* NAV */
+.nav {
+  display: flex;
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.back {
+  padding: 12px 28px;
+  border-radius: 30px;
+  border: 1px solid #333;
+  background: transparent;
+}
+
+.next {
+  padding: 12px 28px;
+  border-radius: 30px;
+  border: none;
+  background: #ddd;
+}
+
+.next:enabled {
+  background: #ccc;
+  cursor: pointer;
+}
+
+/* ERROR */
+.error {
+  color: red;
+  margin-top: 10px;
+}
+
+.hg-footer {
+  margin-top: auto;     /* 🔥 THIS IS THE FIX */
+  background: #f7f4ec;
+  padding: 16px 40px;
+  border-top: 1px solid #e5e1d6;
+}
+
+.disclaimer {
+  font-size: 12px;
+  color: #333;
+}
+
+
+
+/* img{
+  margin-right: 20vw;
+  height: 30%;
+} */
+
+.hg-footer { margin-top: auto; }
+.hg-footer + .footer {
+  margin-top: 0;
+}

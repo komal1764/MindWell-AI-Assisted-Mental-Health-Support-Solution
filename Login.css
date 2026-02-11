@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500&display=swap');
+
+body {
+  margin: 0;
+  background: #f5f7f8;
+  font-family: 'Inter', sans-serif;
+}
+
+.login-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-card {
+  background: white;
+  padding: 50px 40px;
+  width: 420px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  color: #2f3e46;
+  margin-bottom: 8px;
+}
+
+.login-subtitle {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.login-form {
+  margin: 30px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.login-form input {
+  width: 85%;
+  padding: 14px;
+  margin-bottom: 18px;
+  border-radius: 30px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  outline: none;
+}
+
+.login-form button {
+  width: 92%;              /* 🔥 THIS IS THE KEY */
+  padding: 14px;
+  border-radius: 30px;
+  border: none;
+  background: #9fb9cc;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+
+.login-form input:focus {
+  border-color: #9fb9cc;
+}
+
+
+
+.login-form button:hover {
+  background: #89a9be;
+}
+
+
+.login-footer {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.login-footer span {
+  color: #5a7f95;
+  cursor: pointer;
+  font-weight: 500;
+}

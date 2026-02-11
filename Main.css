@@ -1,0 +1,325 @@
+ 
+
+ body {
+  font-family: "Georgia", serif;
+  background: #fafafa;
+  color: #2f3e46;
+} 
+
+body.no-padding {
+  margin: 0;
+  padding: 0;
+  font-family: "Georgia", serif;
+  background: #fafafa;
+  color: #2f3e46;
+}
+
+/* HERO */
+.hero {
+   display: flex;
+  justify-content: space-between;
+  padding: 70px 50px;
+  align-items: center; 
+
+  background: #f2f4f6;      /* 👈 soft greyish tone */
+  display: flex;
+  justify-content: space-between;
+  padding: 90px 50px;       /* slightly more vertical space */
+  align-items: center;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  line-height: 1.2;
+}
+
+.primary-btn {
+  background: #8fb6c9;
+  color: white;
+  border: none;
+  padding: 14px 26px;
+  border-radius: 30px;
+  /* margin-top: ; */
+}
+
+.primary-btn:hover {
+  background: #7da6b8;
+  transform: translateY(-2px);
+}
+
+
+.hero-image img {
+  width: 600px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 140px;
+}
+
+
+/* INTRO */
+.intro {
+  text-align: center;
+  padding: 40px;
+}
+
+/* STEPS */
+.steps {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px;
+}
+
+.step-card {
+  background: #eef5f7;
+  padding: 30px;
+  border-radius: 25px;
+  width: 250px;
+  text-align: center;
+}
+
+.step-card span {
+  background: #7da6b8;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 50%;
+}
+
+/* INFO SECTION */
+.info-section {
+  background: #7da6b8;
+  color: white;
+  display: flex;
+  padding: 60px;
+  gap: 40px;
+}
+
+.info-image img {
+  width: 260px;
+  border-radius: 20px;
+}
+
+.info-text ul {
+  list-style: none;
+  padding: 0;
+}
+
+.info-text li {
+  margin-bottom: 12px;
+}
+
+/* CLOSING */
+.closing {
+  padding: 60px;
+  text-align: center;
+}
+
+/* ANIMATIONS */
+.fade-in {
+  animation: fade 1.2s ease forwards;
+}
+
+.fade-in-delay {
+  animation: fade 1.2s ease forwards;
+  animation-delay: 0.4s;
+}
+
+.slide-up {
+  animation: slideUp 1s ease forwards;
+}
+
+.delay-1 { animation-delay: 0.2s; }
+.delay-2 { animation-delay: 0.4s; }
+
+@keyframes fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+
+
+
+/* panic attack */
+.panic-btn {
+  position: fixed;
+  bottom: 24px;             
+  right: 24px;
+  height: 56px;
+  width: 56px;
+  background: #f2b6b6;        /* soft red */
+  color: #5a1e1e;
+  border-radius: 28px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  text-decoration: none;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  transition: width 0.35s ease, background 0.3s ease;
+  z-index: 9999;
+}
+
+/* Icon */
+.panic-icon {
+  font-size: 22px;
+  font-weight: bold;
+  width: 56px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+/* Hidden text */
+.panic-text {
+  white-space: nowrap;
+  opacity: 0;
+  margin-right: 18px;
+  font-size: 14px;
+  transition: opacity 0.25s ease;
+}
+
+/* Hover expand */
+.panic-btn:hover {
+  width: 260px;
+  background: #f6caca;
+}
+
+/* Reveal text on hover */
+.panic-btn:hover .panic-text {
+  opacity: 1;
+}
+
+/* Optional pulse to subtly attract attention */
+@keyframes gentlePulse {
+  0% { box-shadow: 0 0 0 0 rgba(242, 182, 182, 0.5); }
+  70% { box-shadow: 0 0 0 10px rgba(242, 182, 182, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(242, 182, 182, 0); }
+}
+
+.panic-btn {
+  animation: gentlePulse 3s infinite;
+}
+
+@media (min-width: 768px) {
+  .panic-btn {
+    bottom: 32px;
+  }
+}
+
+
+
+
+
+
+/* STRESS METER SECTION */
+.stress-meter-section {
+  padding: 20px 50px;
+  text-align: center;
+  background: #ffffff;
+}
+
+.stress-meter-section h2 {
+  margin-bottom: 10px;
+  font-size: 32px;
+  color: #2f3e46;
+}
+
+
+
+
+
+
+
+
+
+
+.meter-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* IMAGE DIAL */
+.meter-image {
+  position: relative;
+  width: 650px;
+  height: 300px;
+  background: url("stress-meter.png") no-repeat center;
+  background-size: contain;
+}
+
+
+
+
+
+
+
+
+
+/* NEEDLE */
+.needle {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 4px;
+  height: 200px;
+  background: #2f3e46;
+  transform-origin: bottom center;
+  transform: rotate(-90deg);
+  transition: transform 0.3s ease-out;
+}
+
+/* CENTER DOT */
+.center-dot {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 14px;
+  height: 14px;
+  background: #2f3e46;
+  border-radius: 50%;
+  transform: translateX(-50%);
+}
+
+/* LABELS */
+.meter-labels {
+  display: flex;
+  width: 280px;
+  justify-content: space-between;
+  margin-top: 12px;
+  font-size: 13px;
+  color: #5c6f78;
+}
+
+.needle {
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+
+
+/* BUTTON BELOW METER */
+.stress-action {
+  margin-top: 32px;
+  text-align: center;
+}
+
+.detect-btn {
+  display: inline-block;
+  padding: 16px 36px;
+  background: #8fb6c9;          /* same blue as your theme */
+  color: white;
+  font-family: Georgia, serif;
+  font-size: 16px;
+  border-radius: 30px;
+  text-decoration: none;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.detect-btn:hover {
+  background: #7da6b8;
+  transform: translateY(-2px);
+}

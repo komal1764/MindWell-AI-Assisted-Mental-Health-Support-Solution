@@ -1,0 +1,28 @@
+.location-container {
+  display: flex;
+  height: calc(100vh - 120px); /* header + footer safe */
+}
+
+.sidebar {
+  width: 300px;
+  padding: 15px;
+  background: #f7f7f7;
+  border-right: 1px solid #ddd;
+}
+
+.hospital-card {
+  padding: 10px;
+  margin: 10px 0;
+  background: white;
+  cursor: pointer;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.hospital-card:hover {
+  background: #e9f5ff;
+}
+
+#map {
+  flex: 1;
+}

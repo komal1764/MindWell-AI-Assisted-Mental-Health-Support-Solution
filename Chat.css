@@ -1,0 +1,51 @@
+/* Chat.css */
+
+.chat-container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #ffffff; /* white background */
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+.chat-container h2 {
+  text-align: center;
+  color: #007BFF; /* light blue title */
+  margin-bottom: 20px;
+}
+
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #007BFF; /* light blue border */
+  border-radius: 5px;
+  resize: none;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+button {
+  background-color: #007BFF; /* light blue button */
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  display: block;
+  margin: 0 auto;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #0056b3; /* darker blue on hover */
+}
+
+.status {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+  color: #333333; /* dark text for status */
+}
